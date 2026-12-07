@@ -4,7 +4,7 @@ import time
 import json
 from pathlib import Path
 from llama_cpp import Llama, llama_perf_context, llama_perf_context_reset
-from utils_helpers import data_path, log_model_use, log_instruction_use, resolve_model_path, available_memory_bytes, ask_or_exit, strip_think, wait_while_stopped, next_free_path
+from utils_helpers import data_path, log_instruction_use, resolve_model_path, available_memory_bytes, ask_or_exit, strip_think, wait_while_stopped, next_free_path
 import models
 import settings
 
@@ -59,7 +59,6 @@ def read_perf(llm):
 def load_model(model, c_ntx=None, redirect_logs=settings.WRITE_LOG):
     if c_ntx is None:
         c_ntx = settings.N_CTX
-    log_model_use(model)
     remember_model(model)
     configure_system_role(model)
     path = resolve_model_path(model)

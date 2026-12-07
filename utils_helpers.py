@@ -9,13 +9,6 @@ import settings
 def data_path(filename):
     return Path(__file__).resolve().parent / filename
 
-def log_model_use(model):
-    log_path = data_path(settings.MODEL_LOG_FILE)
-    log_path.parent.mkdir(parents=True, exist_ok=True)
-    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    with open(log_path, "a") as f:
-        f.write(f"{timestamp} {model['repo_id']} {model['filename']}\n")
-
 def log_instruction_use(instruction):
     log_path = data_path(settings.INSTRUCTION_LOG_FILE)
     log_path.parent.mkdir(parents=True, exist_ok=True)

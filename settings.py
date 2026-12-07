@@ -1,6 +1,5 @@
 INPUT_FILE = "input.txt"
 OUTPUT_FILE = "output.txt"
-MODEL_LOG_FILE = "model_use.log"
 INSTRUCTION_LOG_FILE = "instruction_use.log"
 LAST_INSTRUCTION_FILE = "last_used.json"
 OUTPUT_FILE_TEMPLATE = "output_{n}.txt"
