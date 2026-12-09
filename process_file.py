@@ -1,5 +1,6 @@
 import readline
-from utils import build_messages, load_model, load_state_value, load_tokenizer, log_instruction_use, memory_derived_ctx, pick_model, save_state_value, strip_think, wait_while_stopped, next_free_path, read_perf, reset_perf
+from utils import build_messages, load_model, load_state_value, load_tokenizer, memory_derived_ctx, pick_model, save_state_value, read_perf, reset_perf
+from utils_helpers import log_instruction_use, short_model_name, strip_think, wait_while_stopped, next_free_path
 import nonthink
 import settings
 
@@ -164,11 +165,11 @@ def pick_request():
             settings.REQUEST = choice
         break
     save_state_value("instruction", settings.REQUEST)
-    log_instruction_use(settings.REQUEST)
 
 def main():
     model = pick_model()
     pick_request()
+    log_instruction_use(short_model_name(model), settings.REQUEST)
     segment_mode = input("Use segment mode or line mode? [S/l]: ").strip().lower() in ("s", "segment", "y", "")
     use_prev_output = input("Include previous output as context? [y/N]: ").strip().lower() in ("y", "yes")
     nonthink.ask(model)

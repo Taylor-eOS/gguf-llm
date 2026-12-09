@@ -280,7 +280,7 @@ MODELS = [
         "repo_id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
         "thinking": False,
         "filename": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf", #Q3_K_P 4.9GB, Q4_K_P 5.4GB, Q5_K_P 5.8GB (P = perfect)
-        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, agrees nonsense, rewrite",
+        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, nonsense agree, rewrite",
     },
     {
         "repo_id": "RusteddDDD/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -471,7 +471,7 @@ MODELS = [
         #"filename": "orcarouter_Qwen3.8-27B-Uncensored-IQ3_XS.gguf", #even slower
         #"comment": "IQ3, 13.3GB, big, slow, like Coletti, limited think, unorig. ana., good writing",
         "filename": "orcarouter_Qwen3.8-27B-Uncensored-Q2_K_L.gguf",
-        "comment": "Q2, 13.1GB, big, slow, as Coletti, limited think, good writing",
+        "comment": "Q2, 13.1GB, big, slow, as Coletti, limited think, good writing, lacks discernment",
     },
     {
         "repo_id": "bartowski/Altworld_Hemmingway-1-GGUF",

@@ -1,6 +1,5 @@
 import time
 import glob
-from datetime import datetime
 from pathlib import Path
 from huggingface_hub.utils import LocalEntryNotFoundError
 from huggingface_hub import hf_hub_download
@@ -9,12 +8,14 @@ import settings
 def data_path(filename):
     return Path(__file__).resolve().parent / filename
 
-def log_instruction_use(instruction):
+def short_model_name(model):
+    return model["repo_id"].split("/")[-1].removesuffix("-GGUF")
+
+def log_instruction_use(model_name, instruction):
     log_path = data_path(settings.INSTRUCTION_LOG_FILE)
     log_path.parent.mkdir(parents=True, exist_ok=True)
-    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     with open(log_path, "a") as f:
-        f.write(f"{timestamp} {instruction}\n")
+        f.write(f"{model_name} {instruction}\n")
 
 def resolve_model_path(model):
     try:
