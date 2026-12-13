@@ -1,5 +1,6 @@
 import readline
-from utils import build_messages, is_cached, load_model, pick_model, strip_think
+from utils import build_messages, load_model, pick_model
+from utils_helpers import strip_think
 import nonthink
 import settings
 
@@ -21,7 +22,7 @@ def complete(llm, prompt):
     return compact(strip_think(response["choices"][0]["message"]["content"]))
 
 def build_summary_prompt(question, answer):
-    return compact(settings.SUMMARY_INSTRUCTION) + "\n" + f"Q: {question}\nA: {answer}" + "\nCompressed exchange:"
+    return compact(settings.SUMMARY_INSTRUCTION) + "\n" + f"Q: {question}\nA: {answer}" + "\nExchange:"
 
 def summarize(llm, question, answer):
     return separate_answer(complete(llm, build_summary_prompt(question, answer)))

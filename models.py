@@ -252,7 +252,7 @@ MODELS = [
         #"filename": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ4_NL.gguf",
         #"comment": "IQ4, 6.6GB, thinks too much",
         "filename": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf",
-        "comment": "Q4, 7GB, thinks too much",
+        "comment": "Q4, 7GB, thinks too much, boring",
     },
     {
         "repo_id": "unsloth/gemma-4-E2B-it-GGUF",
@@ -280,7 +280,7 @@ MODELS = [
         "repo_id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
         "thinking": False,
         "filename": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf", #Q3_K_P 4.9GB, Q4_K_P 5.4GB, Q5_K_P 5.8GB (P = perfect)
-        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, nonsense agree, rewrite",
+        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, agrees to wrong, rewrite",
     },
     {
         "repo_id": "RusteddDDD/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -355,7 +355,7 @@ MODELS = [
         "comment": "Q5, 2.3GB, small",
     },
     {
-        "repo_id": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+        "repo_id": "mradermacher/Ornith-1.5-9B-uncensored-GGUF", #same as junafinity/Ornith-1.5-9B-uncensored
         "thinking": True,
         "disable_thinking": "enable_thinking",
         #"filename": "Ornith-1.5-9B-uncensored.IQ4_XS.gguf",
@@ -369,8 +369,10 @@ MODELS = [
         "disable_thinking": "enable_thinking",
         #"filename": "Ornith-1.5-9B-CRACK-Q2_K.gguf",
         #"comment": "Q2, 3.8GB, likeable, keeps thinking",
-        "filename": "Ornith-1.5-9B-CRACK-Q3_K_M.gguf", #Q4 5.6GB
-        "comment": "Q3, 4.6GB, likeable",
+        "filename": "Ornith-1.5-9B-CRACK-Q3_K_M.gguf",
+        "comment": "Q3, 4.6GB, likeable, did not refuse, repeats prompts",
+        #"filename": "Ornith-1.5-9B-CRACK-Q3_K_M.gguf", #try
+        #"comment": "Q4, 5.6GB, likeable",
     },
     {
         "repo_id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
@@ -651,6 +653,13 @@ MODELS = [
         "disable_thinking": "enable_thinking", #probably
         "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
         "comment": "Q4, 6.2GB",
+    },
+    {
+        "repo_id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+        "thinking": True,
+        "disable_thinking": "enable_thinking/bos_in_template",
+        "filename": "Nanbeige4.3-3B-Q4_K_M.gguf", #Q6_K 3.7GB
+        "comment": "Q4, 2.8GB, trending, does refuse, ok thinking",
     },
     {
         "repo_id": "",

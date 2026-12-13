@@ -153,7 +153,7 @@ def pick_request():
         sample = " ".join(request.split())[:92]
         print(f"{i}: {sample}")
     while True:
-        choice = read_input(f"Pick an instruction [1-{len(settings.REQUESTS)}], type a custom one, or Enter for last: ")
+        choice = read_input(f"Pick an instruction [1-{len(settings.REQUESTS)}], type a one, or Enter for last: ")
         if choice == "":
             settings.REQUEST = last_instruction
         elif choice.isdigit():
