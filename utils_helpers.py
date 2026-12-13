@@ -15,7 +15,7 @@ def log_instruction_use(model_name, instruction):
     log_path = data_path(settings.INSTRUCTION_LOG_FILE)
     log_path.parent.mkdir(parents=True, exist_ok=True)
     with open(log_path, "a") as f:
-        f.write(f"{model_name} {instruction}\n")
+        f.write(f"{model_name}\n{instruction}\n")
 
 def resolve_model_path(model):
     try:

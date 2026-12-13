@@ -280,7 +280,7 @@ MODELS = [
         "repo_id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
         "thinking": False,
         "filename": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf", #Q3_K_P 4.9GB, Q4_K_P 5.4GB, Q5_K_P 5.8GB (P = perfect)
-        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, agrees to wrong, rewrite",
+        "comment": "Q4, 5.3GB, popular, fast, hilarious, sarcastic, wrong details, agrees wrongly, rewrite",
     },
     {
         "repo_id": "RusteddDDD/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -604,6 +604,13 @@ MODELS = [
         #"comment": "3bit, 13GB, big, MoE, fast, ok think, excellent discernment, may decline",
         "filename": "Ornith-1.5-35B-A3B-GSQ-RCO-3.5bit.gguf", #much bigger than RAM but works
         "comment": "3.5bit, 15.2GB, big, MoE, fast, can lim think, fine discernment, may decline, good chat",
+    },
+    {
+        "repo_id": "dealignai/Ornith-1.5-35B-A3B-UNCENSORED-GGUF",
+        "thinking": True,
+        "disable_thinking": "enable_thinking",
+        "filename": "Ornith-1.5-35B-A3B-CRACK-Q3_K_M.gguf", #Q2_K 13.2GB if it doesn't run
+        "comment": "Q3, 17.2GB, big, seems to work fast enough, keep context small, dumb image ideas",
     },
     #{
     #    "repo_id": "pfeifferj/Spark-X2.5-4B-GSQ-RCO-GGUF", #loading crashes

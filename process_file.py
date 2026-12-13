@@ -153,7 +153,7 @@ def pick_request():
         sample = " ".join(request.split())[:92]
         print(f"{i}: {sample}")
     while True:
-        choice = read_input(f"Pick an instruction [1-{len(settings.REQUESTS)}], type a one, or Enter for last: ")
+        choice = read_input(f"Type instruction, pick 1-{len(settings.REQUESTS)}, Enter for last: ")
         if choice == "":
             settings.REQUEST = last_instruction
         elif choice.isdigit():
@@ -166,12 +166,24 @@ def pick_request():
         break
     save_state_value("instruction", settings.REQUEST)
 
+def pick_prev_output_chars():
+    while True:
+        choice = read_input(f"Characters of previous output to include ({settings.PREV_OUTPUT_CONTEXT_CHARS}): ")
+        if choice == "":
+            return
+        if choice.isdigit() and int(choice) > 0:
+            settings.PREV_OUTPUT_CONTEXT_CHARS = int(choice)
+            return
+        print("Invalid number.")
+
 def main():
     model = pick_model()
     pick_request()
     log_instruction_use(short_model_name(model), settings.REQUEST)
     segment_mode = input("Use segment mode or line mode? [S/l]: ").strip().lower() in ("s", "segment", "y", "")
     use_prev_output = input("Include previous output as context? [y/N]: ").strip().lower() in ("y", "yes")
+    if use_prev_output:
+        pick_prev_output_chars()
     nonthink.ask(model)
     configure_token_cap(model)
     with open(settings.INPUT_FILE, "r", encoding="utf-8") as infile:
