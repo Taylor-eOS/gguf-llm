@@ -178,10 +178,11 @@ def pick_prev_output_chars():
 
 def main():
     model = pick_model()
+    model_name_shortened = short_model_name(model)
     pick_request()
-    log_instruction_use(short_model_name(model), settings.REQUEST)
+    log_instruction_use(model_name_shortened, settings.REQUEST)
     segment_mode = input("Use segment mode or line mode? [S/l]: ").strip().lower() in ("s", "segment", "y", "")
-    use_prev_output = input("Include previous output as context? [y/N]: ").strip().lower() in ("y", "yes")
+    use_prev_output = settings.ASK_PREV and input("Include previous output as context? [y/N]: ").strip().lower() in ("y", "yes")
     if use_prev_output:
         pick_prev_output_chars()
     nonthink.ask(model)
@@ -196,6 +197,7 @@ def main():
     output_path = next_free_path(settings.OUTPUT_FILE_TEMPLATE)
     print(f"Writing output to {output_path}.")
     with open(output_path, "x", encoding="utf-8") as outfile:
+        outfile.write(model_name_shortened + "\n")
         process_segments(llm, segments, outfile, use_prev_output)
 
 if __name__ == "__main__":

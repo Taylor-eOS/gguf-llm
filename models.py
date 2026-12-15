@@ -286,7 +286,7 @@ MODELS = [
         "repo_id": "RusteddDDD/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
         "thinking": False,
         "filename": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf", #has same quants as above
-        "comment": "Q5, 5.8GB, bigger quant of the above",
+        "comment": "Q5, 5.8GB, bigger quant of above",
     },
     {
         "repo_id": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
@@ -610,7 +610,7 @@ MODELS = [
         "thinking": True,
         "disable_thinking": "enable_thinking",
         "filename": "Ornith-1.5-35B-A3B-CRACK-Q3_K_M.gguf", #Q2_K 13.2GB if it doesn't run
-        "comment": "Q3, 17.2GB, big, seems to work fast enough, keep context small, dumb image ideas",
+        "comment": "Q3, 17.2GB, big, seems fast enough, keep context small, dumb images, gets confused",
     },
     #{
     #    "repo_id": "pfeifferj/Spark-X2.5-4B-GSQ-RCO-GGUF", #loading crashes

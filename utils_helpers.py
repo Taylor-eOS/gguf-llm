@@ -9,7 +9,9 @@ def data_path(filename):
     return Path(__file__).resolve().parent / filename
 
 def short_model_name(model):
-    return model["repo_id"].split("/")[-1].removesuffix("-GGUF")
+    name = model["repo_id"].split("/")[-1]
+    tokens = [token for token in name.split("-") if token.lower() not in settings.NOISE_TOKENS]
+    return "-".join(tokens)
 
 def log_instruction_use(model_name, instruction):
     log_path = data_path(settings.INSTRUCTION_LOG_FILE)
