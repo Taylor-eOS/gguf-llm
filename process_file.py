@@ -180,12 +180,12 @@ def main():
     model = pick_model()
     model_name_shortened = short_model_name(model)
     pick_request()
-    log_instruction_use(model_name_shortened, settings.REQUEST)
     segment_mode = input("Use segment mode or line mode? [S/l]: ").strip().lower() in ("s", "segment", "y", "")
     use_prev_output = settings.ASK_PREV and input("Include previous output as context? [y/N]: ").strip().lower() in ("y", "yes")
     if use_prev_output:
         pick_prev_output_chars()
     nonthink.ask(model)
+    log_instruction_use(model_name_shortened, settings.REQUEST)
     configure_token_cap(model)
     with open(settings.INPUT_FILE, "r", encoding="utf-8") as infile:
         segments = read_segments(infile) if segment_mode else read_line_segments(infile)
