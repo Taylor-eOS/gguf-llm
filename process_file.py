@@ -185,7 +185,6 @@ def main():
     if use_prev_output:
         pick_prev_output_chars()
     nonthink.ask(model)
-    log_instruction_use(model_name_shortened, settings.REQUEST)
     configure_token_cap(model)
     with open(settings.INPUT_FILE, "r", encoding="utf-8") as infile:
         segments = read_segments(infile) if segment_mode else read_line_segments(infile)
@@ -196,6 +195,7 @@ def main():
     check_segments_fit(llm, segments, use_prev_output)
     output_path = next_free_path(settings.OUTPUT_FILE_TEMPLATE)
     print(f"Writing output to {output_path}.")
+    log_instruction_use(model_name_shortened, settings.REQUEST)
     with open(output_path, "x", encoding="utf-8") as outfile:
         outfile.write(model_name_shortened + "\n")
         process_segments(llm, segments, outfile, use_prev_output)

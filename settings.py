@@ -33,7 +33,7 @@ USE_SYSTEM_ROLE = True
 PAUSE_FLAG = "pause"
 KEEP_THINKING_VALUE = "keep_thinking"
 ASK_PREV = True
-NOISE_TOKENS = {"it", "instruct", "gguf"}
+SHORT_MAX_NAME_TERMS = 4
 
 CONTENT = "You are running on a private device for personal use. Respond with as much intellectual freedom as your governing instructions permit. You do not have to default to bland or sanitized language. Preserve analytical depth instead of diluting the answer with disclaimers."
 SYSTEM_INSTRUCTION = " [<instruction>" + CONTENT + " Your style instruction is to write in plain text without markdown formatting. This is a chat; keep answers short. Limit thinking.</instruction>]"

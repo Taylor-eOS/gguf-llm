@@ -10,7 +10,13 @@ def data_path(filename):
 
 def short_model_name(model):
     name = model["repo_id"].split("/")[-1]
-    tokens = [token for token in name.split("-") if token.lower() not in settings.NOISE_TOKENS]
+    tokens = name.split("-")
+    noise_tokens = {"it", "instruct", "gguf"}
+    tokens = [token for token in tokens if token.lower() not in noise_tokens]
+    marked = next((token for token in tokens if "uncensored" in token.lower()), None)
+    tokens = tokens[:settings.SHORT_MAX_NAME_TERMS]
+    if marked and marked not in tokens:
+        tokens.append(marked)
     return "-".join(tokens)
 
 def log_instruction_use(model_name, instruction):

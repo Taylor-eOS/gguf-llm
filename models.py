@@ -645,7 +645,7 @@ MODELS = [
         "thinking": True,
         "disable_thinking": "enable_thinking",
         "filename": "GGUF/Qwen3.8-27B-Coder390-EfficientThink-Q2LynnStyle-Q8MTP.gguf",
-        "comment": "Q2, 13.5GB, big, quite slow, interesting summ",
+        "comment": "Q2, 13.5GB, big, very slow, interesting summ, good",
     },
     {
         "repo_id": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
