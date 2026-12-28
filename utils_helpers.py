@@ -9,7 +9,9 @@ def data_path(filename):
     return Path(__file__).resolve().parent / filename
 
 def short_model_name(model):
-    name = model["repo_id"].split("/")[-1]
+    name = model["repo_id"]
+    if settings.SPLIT_NAME:
+        name = name.split("/")[-1]
     tokens = name.split("-")
     noise_tokens = {"it", "instruct", "gguf"}
     tokens = [token for token in tokens if token.lower() not in noise_tokens]

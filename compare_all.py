@@ -5,7 +5,7 @@ from utils_helpers import short_model_name, next_free_path
 import nonthink
 import settings
 
-REQUEST = input("Prompt to process with all cached models: ")
+REQUEST_LINE = "Prompt to process with all cached models: "
 
 def cached_models():
     return [m for m in available_models() if is_cached(m)]
@@ -47,7 +47,8 @@ def main():
         print("No input segments.")
         return
     print(f"{len(models_to_run)} cached models will be run.")
-    settings.REQUEST = REQUEST
+    request = input(REQUEST_LINE)
+    settings.REQUEST = request
     base_max_tokens = settings.MAX_TOKENS
     output_path = next_free_path(settings.OUTPUT_FILE_TEMPLATE)
     print(f"Writing output to {output_path}.")
