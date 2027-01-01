@@ -77,7 +77,7 @@ MODELS = [
         "repo_id": "DreamFast/gemma-3-12b-it-heretic-v2",
         "thinking": False,
         "filename": "gguf/gemma-3-12b-it-heretic-v2-Q4_K_M.gguf",
-        "comment": "Q4, 7.3GB, uncensored, slow, verbose, swaps, interesting, slow-ish, boring chat",
+        "comment": "Q4, 7.3GB, slow, verbose, swaps, uncen, interesting, slow-ish, boring chat",
     },
     {
         "repo_id": "DreamFast/qwen3-8b-heretic",
@@ -90,7 +90,7 @@ MODELS = [
         "repo_id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
         "thinking": False,
         "filename": "meta-llama-3.1-8b-instruct-abliterated.Q4_K_M.gguf", #seems to make similar responses as Q6 but that was more restricted
-        "comment": "Q4, 4.9GB, clever, uncensored",
+        "comment": "Q4, 4.9GB, clever, uncen",
     },
     {
         "repo_id": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
@@ -132,7 +132,7 @@ MODELS = [
         #"filename": "aya-expanse-8b-abliterated.i1-IQ4_XS.gguf",
         #"comment": "IQ4, 4.6GB",
         "filename": "aya-expanse-8b-abliterated.i1-Q4_K_M.gguf",
-        "comment": "Q4, 5.1GB, uncensored, some French, fast, useful, long context, unoriginal",
+        "comment": "Q4, 5.1GB, uncen, some French, fast, useful, long context, unoriginal",
     },
     {
         "repo_id": "MaziyarPanahi/mistral-small-3.1-24b-instruct-2503-hf-GGUF",
@@ -206,9 +206,9 @@ MODELS = [
         "repo_id": "dphn/Dolphin3.0-Llama3.1-8B-GGUF",
         "thinking": False,
         #"filename": "Dolphin3.0-Llama3.1-8B-Q6_K.gguf", #small ones might fit Pi
-        #"comment": "Q6, 6.6GB, in separate script, uncensored, interesting",
+        #"comment": "Q6, 6.6GB, in separate script, uncen, interesting",
         "filename": "Dolphin3.0-Llama3.1-8B-Q4_K_M.gguf",
-        "comment": "Q4, 4.9GB, in separate script, uncensored, interesting",
+        "comment": "Q4, 4.9GB, in separate script, uncen, interesting",
     },
     {
         "repo_id": "second-state/dolphin-2.6-mistral-7B-GGUF",
@@ -513,7 +513,7 @@ MODELS = [
         "repo_id": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
         "thinking": False,
         "filename": "Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated.i1-Q2_K.gguf",
-        "comment": "Q2, 11.3GB, big, uncensored, simple request loop",
+        "comment": "Q2, 11.3GB, big, uncen, simple request loop",
     },
     {
         "repo_id": "bytkim/Qwen3.6-27B-MTP-pi-tune-GGUF",
@@ -547,11 +547,11 @@ MODELS = [
         "thinking": True,
         "disable_thinking": "enable_thinking",
         #"filename": "Huihui-Qwen3.8-27B-abliterated-Q2_K.gguf",
-        #"comment": "Q2, 10.9GB, big, uncensored, works, ok think, slow",
+        #"comment": "Q2, 10.9GB, big, uncen, works, ok think, slow",
         "filename": "Huihui-Qwen3.8-27B-abliterated-UD-Q3_K_XL.gguf", #if this is too big use the next one
-        "comment": "Q3, 13.3GB, big, uncensored",
+        "comment": "Q3, 13.3GB, big, uncen",
         #"filename": "Huihui-Qwen3.8-27B-abliterated-UD-Q2_K_XL.gguf",
-        #"comment": "Q2, 10GB, big, uncensored",
+        #"comment": "Q2, 10GB, big, uncen",
     },
     {
         "repo_id": "XeyonAI/Helcyon-Solara-2-14b-v2.0-GGUF",
@@ -587,7 +587,7 @@ MODELS = [
         "repo_id": "bartowski/Qwen2.5-Coder-14B-Instruct-abliterated-GGUF",
         "thinking": True,
         "filename": "Qwen2.5-Coder-14B-Instruct-abliterated-Q4_K_M.gguf", #many more; says K quants think less
-        "comment": "Q4, 9GB, big, old, uncensored",
+        "comment": "Q4, 9GB, big, old, uncen",
     },
     {
         "repo_id": "unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF",
